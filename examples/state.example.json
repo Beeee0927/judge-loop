@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "phase": "awaiting_review",
+  "round": 1,
+  "task": "实现 xxx 功能",
+  "handoff": ".agent-review/001-handoff.md",
+  "review": ".agent-review/001-review.md",
+  "reviewerSessionId": "00000000-0000-0000-0000-000000000000",
+  "reviewerSessionStarted": false,
+  "updatedAt": "2026-06-09T00:00:00.0000000+08:00",
+  "lastError": null
+}

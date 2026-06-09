@@ -1,0 +1,4 @@
+.agent-review/
+.agent-review-runs/
+*.local.json
+*.log
